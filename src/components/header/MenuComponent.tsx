@@ -9,7 +9,7 @@ export default function Menu() {
       <img
         onClick={() => setIsModalOpen(true)}
         className="w-6 block tablet:hidden"
-        src="../public/menu.png"
+        src="/menu.png"
         alt="menu_logo"
       />
       <div className="hidden tablet:flex">
