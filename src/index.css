@@ -1,0 +1,7 @@
+@import "tailwindcss";
+
+@theme {
+  --breakpoint-mobile: 375px;  
+  --breakpoint-tablet: 768px;  
+  --breakpoint-desctop: 1440px; 
+}
