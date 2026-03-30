@@ -1,7 +1,7 @@
 import { useForm, type SubmitHandler } from "react-hook-form";
 import ButtonBordered from "../ButtonBordered";
 import { useState } from "react";
-import RegModal from "../RegModal";
+import RegModal from "../../../public/RegModal";
 
 interface IForm {
   name: string;
