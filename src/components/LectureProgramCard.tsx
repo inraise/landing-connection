@@ -27,7 +27,7 @@ export default function LectureProgramCard({
           <h3>{title}</h3>
           <img
             className={`transition-transform duration-300 w-4 h-4 ${isOpen ? "rotate-180" : "rotate-0"}`}
-            src="../src/assets/chevron_down.png"
+            src="../public/chevron_down.png"
           />
         </div>
       </div>

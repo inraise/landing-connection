@@ -52,7 +52,7 @@ export default function LectureProgramComponent({ setValue }: Props) {
               "Вертикальное импортозамещение: Путь к технологической безопасности сетей связи",
             description:
               "Александр Григорищенко, руководитель продуктового офиса NGN/IMS",
-            image: "../src/assets/pavel_filippov.png",
+            image: "../public/pavel_filippov.png",
             company: "НТЦ ПРОТЕЙ",
           },
           {
@@ -60,7 +60,7 @@ export default function LectureProgramComponent({ setValue }: Props) {
             time: "12:00-13:00",
             title: "Экосистема Унифицированных Коммуникаций ПРОТЕЙ",
             description: "Роман Дмитриев, Пресейл-менеджер ",
-            image: "../src/assets/roman_dmitriev.png",
+            image: "../public/roman_dmitriev.png",
             company: "ПРОТЕЙ Технологии",
           },
           {
@@ -70,7 +70,7 @@ export default function LectureProgramComponent({ setValue }: Props) {
               "Единая среда реагирования: как связь управляет инцидентами в ERP и системах безопасности",
             description:
               "Павел Филлипов, Руководитель группы продуктового маркетинга",
-            image: "../src/assets/pavel_filippov.png",
+            image: "../public/pavel_filippov.png",
             company: "ПРОТЕЙ Технологии",
           },
           {
@@ -79,7 +79,7 @@ export default function LectureProgramComponent({ setValue }: Props) {
             title:
               "Управление инфраструктурой в распределенных сетях: котроль сотен объектов из одной точки",
             description: "Роман Дмитриев, Пресейл-менеджер",
-            image: "../src/assets/roman_dmitriev.png",
+            image: "../public/roman_dmitriev.png",
             company: "ПРОТЕЙ Технологии",
           },
         ]}
@@ -97,7 +97,7 @@ export default function LectureProgramComponent({ setValue }: Props) {
             title:
               "Выделенные сети pLTE на объектах КИИ. Надежная транспортная среда для взаимодействия людей и координации устройств",
             description: "Кочетков Игорь, руководитель направления частных сетей",
-            image: "../src/assets/pavel_filippov.png",
+            image: "../public/pavel_filippov.png",
             company: "НТЦ ПРОТЕЙ",
           },
           {
@@ -106,7 +106,7 @@ export default function LectureProgramComponent({ setValue }: Props) {
             title:
               "Технологии профессиональной радиосвязи для критической связи в экстренных ситуациях",
             description: "",
-            image: "../src/assets/pavel_filippov.png",
+            image: "../public/pavel_filippov.png",
             company: "НТЦ ПРОТЕЙ",
           },
           {
@@ -114,7 +114,7 @@ export default function LectureProgramComponent({ setValue }: Props) {
             time: "12:00-13:00",
             title: "Системы оперативно-диспетчерской связи и управления: зонтичная система мониторинга",
             description: "Павел Филлипов, руководитель группы продуктового маркетинга",
-            image: "../src/assets/pavel_filippov.png",
+            image: "../public/pavel_filippov.png",
             company: "ПРОТЕЙ Технологии",
           },
           {
@@ -122,7 +122,7 @@ export default function LectureProgramComponent({ setValue }: Props) {
             time: "16:00-17:00",
             title: "Тактическая система связи и оперативного реагирования «Метель»",
             description: "Олег Федоровских, руководитель проектного офиса",
-            image: "../src/assets/pavel_filippov.png",
+            image: "../public/pavel_filippov.png",
             company: "ПРОТЕЙ СТ",
           },
         ]}
@@ -140,7 +140,7 @@ export default function LectureProgramComponent({ setValue }: Props) {
             title:
               "Надежная корпоративная сеть телефонной связи - что нужно и как создать?",
             description: "Пыхалов Виталий, Менеджер продуктов",
-            image: "../src/assets/pavel_filippov.png",
+            image: "../public/pavel_filippov.png",
             company: "ПРОТЕЙ Технологии",
           },
           {
@@ -149,7 +149,7 @@ export default function LectureProgramComponent({ setValue }: Props) {
             title:
               "Стратегия обеспечения высокой доступности и надёжности информационных систем",
             description: "Олег Федоровских, руководитель проектного офиса",
-            image: "../src/assets/pavel_filippov.png",
+            image: "../public/pavel_filippov.png",
             company: "ПРОТЕЙ СТ",
           },
           {
@@ -157,7 +157,7 @@ export default function LectureProgramComponent({ setValue }: Props) {
             time: "12:00-13:00",
             title: "Неизвестно, будет ли",
             description: "123",
-            image: "../src/assets/pavel_filippov.png",
+            image: "../public/pavel_filippov.png",
             company: "123",
           },
           {
@@ -165,7 +165,7 @@ export default function LectureProgramComponent({ setValue }: Props) {
             time: "16:00-17:00",
             title: "Неизвестно, будет ли",
             description: "123",
-            image: "../src/assets/pavel_filippov.png",
+            image: "../public/pavel_filippov.png",
             company: "123",
           },
         ]}

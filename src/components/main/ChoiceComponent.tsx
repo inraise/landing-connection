@@ -15,7 +15,7 @@ export default function ChoiceComponent() {
       <div className="block tablet:flex justify-between">
         <div className="flex flex-col justify-start w-full desctop:w-auto">
           <CardComponent
-            image={"../src/assets/stack.png"}
+            image={"../public/stack.png"}
             title={"Контролируемость архитектуры"}
             description={
               "Полный цикл разработки и производства как фактор управляемости"
@@ -23,7 +23,7 @@ export default function ChoiceComponent() {
           />
 
           <CardComponent
-            image={"../src/assets/document.png"}
+            image={"../public/document.png"}
             title={"Требования регуляторов"}
             description={"Соответствие нормативной базе⠀без компромиссов⠀⠀"}
           />
@@ -31,14 +31,14 @@ export default function ChoiceComponent() {
         <div className="w-8"></div>
         <div className="flex flex-col justify-end w-full desctop:w-auto">
           <CardComponent
-            image={"../src/assets/security_shield.png"}
+            image={"../public/security_shield.png"}
             title={"Устойчивость КИИ"}
             description={
               "Способность инфраструктуры противостоять сложным и продолжительным угрозам"
             }
           />
           <CardComponent
-            image={"../src/assets/cyber_shield.png"}
+            image={"../public/cyber_shield.png"}
             title={"Информационная безопасность"}
             description={
               "Безопасная разработка, аудит и мониторинг защищённости"

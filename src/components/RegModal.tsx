@@ -11,7 +11,7 @@ export default function RegModal({ isOpen, onClose, children }: ModalProps) {
   // 30%, что модальное окно с текстом ошибки
   const [num] = useState(() => Math.floor(Math.random() * 2));
 
-  if (num === 0) {
+  if (num === 1) {
     children = <h3>Ошибка отправки запроса</h3>
   }
 

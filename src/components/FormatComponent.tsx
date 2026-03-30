@@ -22,7 +22,7 @@ export default function FormatComponent({
     >
       <div className="self-stretch flex flex-col justify-start items-start gap-3">
         <div className="w-16 h-16 p-2 bg-linear-to-r from-blue-600/10 to-sky-300/10 rounded-lg outline -outline-offset-1 outline-sky-300/80 inline-flex justify-start items-start gap-2.5">
-          <img className="w-12 h-12" src="../src/assets/meeting_room.png" />
+          <img className="w-12 h-12" src="../public/meeting_room.png" />
         </div>
         <div className="flex flex-col justify-start items-start gap-2">
           <h3>{title}</h3>
@@ -32,25 +32,25 @@ export default function FormatComponent({
         <div className="justify-start flex flex-col items-start gap-2 tablet:gap-4">
           <div className="self-stretch inline-flex items-center gap-2.5">
             <div className="justify-center flex items-center w-6 h-6 bg-linear-to-r from-blue-600/10 to-sky-300/10 rounded-full border border-sky-300/80">
-              <img className="w-3 h-2.5" src="../src/assets/check_mark.png" />
+              <img className="w-3 h-2.5" src="../public/check_mark.png" />
             </div>
             <p>{points[0]}</p>
           </div>
           <div className="mt-2 self-stretch inline-flex items-center gap-2.5">
             <div className="justify-center flex items-center w-6 h-6 bg-linear-to-r from-blue-600/10 to-sky-300/10 rounded-full border border-sky-300/80">
-              <img className="w-3 h-2.5" src="../src/assets/check_mark.png" />
+              <img className="w-3 h-2.5" src="../public/check_mark.png" />
             </div>
             <p>{points[1]}</p>
           </div>
           <div className="mt-2 self-stretch inline-flex items-center gap-2.5">
             <div className="justify-center flex items-center w-6 h-6 bg-linear-to-r from-blue-600/10 to-sky-300/10 rounded-full border border-sky-300/80">
-              <img className="w-3 h-2.5" src="../src/assets/check_mark.png" />
+              <img className="w-3 h-2.5" src="../public/check_mark.png" />
             </div>
             <p>{points[2]}</p>
           </div>
           <div className="mt-2 self-stretch inline-flex items-center gap-2.5">
             <div className="justify-center flex items-center w-6 h-6 bg-linear-to-r from-blue-600/10 to-sky-300/10 rounded-full border border-sky-300/80">
-              <img className="w-3 h-2.5" src="../src/assets/check_mark.png" />
+              <img className="w-3 h-2.5" src="../public/check_mark.png" />
             </div>
             <p>{points[3]}</p>
           </div>
