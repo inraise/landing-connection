@@ -2,6 +2,7 @@ import { useForm, type SubmitHandler } from "react-hook-form";
 import ButtonBordered from "../ButtonBordered";
 import { useState } from "react";
 import RegModal from "../RegModal";
+import { IMaskInput } from "react-imask";
 
 interface IForm {
   name: string;
@@ -17,7 +18,13 @@ interface Props {
 }
 
 export default function LectureRegistrationComponent({ value }: Props) {
-  const { register, handleSubmit, formState } = useForm<IForm>();
+  const {
+    register,
+    handleSubmit,
+    formState,
+    setValue,
+    watch,
+  } = useForm<IForm>();
   const [isSuccessModalOpen, setIsSuccessModalOpen] = useState(false);
 
   const errorName = formState.errors.name?.message;
@@ -25,6 +32,8 @@ export default function LectureRegistrationComponent({ value }: Props) {
   const errorCompany = formState.errors.company?.message;
   const errorPosition = formState.errors.position?.message;
   const errorEmail = formState.errors.email?.message;
+
+  const phoneValue = watch("phone");
 
   const onSubmit: SubmitHandler<IForm> = (data) => {
     console.log(data);
@@ -67,17 +76,19 @@ export default function LectureRegistrationComponent({ value }: Props) {
 
             <div className="tablet:w-full self-stretch flex flex-col justify-center items-start gap-2">
               <p>Телефон*</p>
-              <input
+
+              <IMaskInput
                 type="tel"
-                className="focus:outline-white focus:outline-1 w-full self-stretch h-9 p-2 bg-gray-950/50 rounded-lg inline-flex justify-start items-center gap-3 placeholder:justify-start placeholder:text-gray-600 text-[8px] tablet:text-[12px] desctop:text-[14px]"
+                mask="+{7} (000) 000-00-00"
+                value={phoneValue || ""}
+                onAccept={(value) =>
+                  setValue("phone", value, { shouldValidate: true })
+                }
                 placeholder="+7 (987) 654-32-10"
                 {...register("phone", {
                   required: "Заполните поле Телефон",
-                  pattern: {
-                    value: /^\+7\s\(\d{3}\)\s\d{3}-\d{2}-\d{2}$/,
-                    message: "Номер телефона некорректный",
-                  },
                 })}
+                className="focus:outline-white focus:outline-1 w-full self-stretch h-9 p-2 bg-gray-950/50 rounded-lg inline-flex justify-start items-center gap-3 placeholder:justify-start placeholder:text-gray-600 text-[8px] tablet:text-[12px] desctop:text-[14px]"
               />
 
               {errorPhone && <h6 className="text-red-400">{errorPhone}</h6>}
